@@ -1,0 +1,19 @@
+{
+  "source": "ธนาคารแห่งประเทศไทย — เงินให้กู้ยืมแก่ภาคครัวเรือน (EC_MB_039_S2, BOTWEBSTAT reportID=985), แถว \"รวม\" และ \"ต่อ GDP (%)\"",
+  "sourceUrl": "https://app.bot.or.th/BTWS_STAT/statistics/BOTWEBSTAT.aspx?reportID=985&language=TH",
+  "fetchedAt": "2026-07-02",
+  "fetchedWith": "scripts/fetch-bot.mjs (windows Q1/2566–Q4/2566 and Q1/2567–Q4/2568; site served data up to Q2/2568)",
+  "unit": "million THB",
+  "anchors": [
+    { "quarter": "Q1/2566", "endDate": "2023-03-31", "debtMTHB": 15987424, "pctGDP": 90.7 },
+    { "quarter": "Q2/2566", "endDate": "2023-06-30", "debtMTHB": 16109903, "pctGDP": 90.7 },
+    { "quarter": "Q3/2566", "endDate": "2023-09-30", "debtMTHB": 16223940, "pctGDP": 90.7 },
+    { "quarter": "Q4/2566", "endDate": "2023-12-31", "debtMTHB": 16391453, "pctGDP": 91.1 },
+    { "quarter": "Q1/2567", "endDate": "2024-03-31", "debtMTHB": 16370724, "pctGDP": 90.4 },
+    { "quarter": "Q2/2567", "endDate": "2024-06-30", "debtMTHB": 16359957, "pctGDP": 89.4 },
+    { "quarter": "Q3/2567", "endDate": "2024-09-30", "debtMTHB": 16357136, "pctGDP": 88.5 },
+    { "quarter": "Q4/2567", "endDate": "2024-12-31", "debtMTHB": 16425623, "pctGDP": 87.9 },
+    { "quarter": "Q1/2568", "endDate": "2025-03-31", "debtMTHB": 16313738, "pctGDP": 86.7 },
+    { "quarter": "Q2/2568", "endDate": "2025-06-30", "debtMTHB": 16308809, "pctGDP": 86.3 }
+  ]
+}

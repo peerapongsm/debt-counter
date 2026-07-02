@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0b1020"/>
+  <text x="32" y="44" font-size="36" font-weight="700" text-anchor="middle" fill="#4ade80" font-family="system-ui, sans-serif">฿</text>
+  <path d="M14 50 L50 50" stroke="#4ade80" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+</svg>
