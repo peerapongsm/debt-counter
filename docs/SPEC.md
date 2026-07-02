@@ -26,7 +26,8 @@ No runtime API calls. Two JSON files under `data/`, transcribed from real source
 }
 ```
 - Transcribe **at least the last 8 quarters** (more is fine; series exists from Q1/2555) so the chart/context and rate derivation have real history.
-- The two values already verified GREEN: Q4/2568 = 16,443,669 ล้านบาท (86.7% GDP); Q4/2567 = 16,435,588 ล้านบาท (88.0% GDP). All other quarters must be fetched and transcribed the same way — **never estimated**.
+- All values must be fetched from the live BOT table and transcribed — **never estimated**.
+- **Correction (2026-07-02, implementation):** the starter's "verified" anchors (Q4/2568 = 16,443,669; Q4/2567 = 16,435,588) do **not** match the live table. As fetched via `scripts/fetch-bot.mjs` on 2026-07-02, the latest published quarter is **Q2/2568 = 16,308,809 ล้านบาท (86.3% GDP)** and Q4/2567 reads **16,425,623 (87.9%, revised "r")**. The live source wins; the sanity test pins the live-fetched values. Both QoQ and YoY deltas are currently negative — the counter ticks **down**.
 - Buddhist-era quarters map to calendar quarter end dates (Q4/2568 → 2025-12-31).
 
 ### `data/population.json`
