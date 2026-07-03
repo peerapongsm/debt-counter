@@ -27,7 +27,7 @@ export default function Page() {
       <header>
         <h1>หนี้ครัวเรือนไทยตอนนี้</h1>
         {rate <= 0 && (
-          <p className="honesty-note">
+          <p className="honesty-note callout">
             ใช่ คุณอ่านไม่ผิด — ตัวเลขกำลัง<strong>ลดลง</strong>จริง ๆ
             ไตรมาสล่าสุดหนี้ครัวเรือนไทยหดตัว ตัวนับนี้จึงวิ่งถอยหลัง
           </p>
@@ -65,7 +65,7 @@ export default function Page() {
       <section className="actions">
         <a
           className="btn btn-primary"
-          href="https://peerapongsm.github.io/klai-nee/"
+          href="https://klai-nee.peerapongsm.dev"
           data-umami-event="klai-nee-click"
         >
           เครียดเรื่องหนี้? ลอง คลายหนี้ →
@@ -74,18 +74,20 @@ export default function Page() {
       </section>
 
       <footer>
-        <p className="disclaimer">
-          ตัวเลขที่วิ่งคือการประมาณเชิงเส้นจากข้อมูลรายไตรมาสล่าสุดของธนาคารแห่งประเทศไทย
-          (อัตราจากผลต่างไตรมาส {anchors[anchors.length - 2].quarter} → {latest.quarter})
-          ไม่ใช่ยอดหนี้จริงวินาทีต่อวินาที · ธปท. เผยแพร่ข้อมูลใหม่ทุกไตรมาส
-        </p>
-        <div className="sources">
-          <a className="btn btn-ghost" href={anchorsFile.sourceUrl}>
-            ที่มา: ธปท. — เงินให้กู้ยืมแก่ภาคครัวเรือน
-          </a>
-          <a className="btn btn-ghost" href={populationFile.sourceUrl}>
-            ที่มา: กรมการปกครอง — สถิติประชากร
-          </a>
+        <div className="footer-card">
+          <p className="disclaimer">
+            ตัวเลขที่วิ่งคือการประมาณเชิงเส้นจากข้อมูลรายไตรมาสล่าสุดของธนาคารแห่งประเทศไทย
+            (อัตราจากผลต่างไตรมาส {anchors[anchors.length - 2].quarter} → {latest.quarter})
+            ไม่ใช่ยอดหนี้จริงวินาทีต่อวินาที · ธปท. เผยแพร่ข้อมูลใหม่ทุกไตรมาส
+          </p>
+          <div className="sources">
+            <a className="btn btn-ghost" href={anchorsFile.sourceUrl}>
+              ที่มา: ธปท. — เงินให้กู้ยืมแก่ภาคครัวเรือน
+            </a>
+            <a className="btn btn-ghost" href={populationFile.sourceUrl}>
+              ที่มา: กรมการปกครอง — สถิติประชากร
+            </a>
+          </div>
         </div>
         <p className="muted">
           ข้อมูลถอดจากต้นทางเมื่อ {anchorsFile.fetchedAt} · โปรเจกต์ #16 ใน project-365

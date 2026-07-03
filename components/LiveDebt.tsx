@@ -43,7 +43,7 @@ export default function LiveDebt({
   const share = perCapita(value, population);
 
   return (
-    <section className="live">
+    <section className="live hero-card">
       <p className={`direction ${falling ? 'falling' : 'rising'}`} role="status">
         <span aria-hidden="true">{falling ? '▼' : '▲'}</span>{' '}
         {falling ? 'กำลังลดลง' : 'กำลังเพิ่มขึ้น'}

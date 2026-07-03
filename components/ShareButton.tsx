@@ -16,7 +16,7 @@ export default function ShareButton({
     const now = Date.now();
     const value = valueAt(anchors, now);
     const text = `หนี้ครัวเรือนไทยตอนนี้ ≈ ${formatBaht(value)} บาท — ส่วนของคุณ ≈ ${formatBaht(perCapita(value, population))} บาท`;
-    const url = 'https://peerapongsm.github.io/debt-counter/';
+    const url = 'https://debt-counter.peerapongsm.dev/';
     if (navigator.share) {
       try {
         await navigator.share({ title: 'หนี้ครัวเรือนสด', text, url });
